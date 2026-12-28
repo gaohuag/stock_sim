@@ -1,5 +1,5 @@
 {
-  "cash": 70312.717657,
+  "cash": 70302.832857,
   "positions": [
     {
       "code": "513130",
@@ -26,8 +26,8 @@
       "code": "605117",
       "name": "德业股份",
       "quantity": 100,
-      "cost_price": 60.9387,
-      "buy_date": "2026-12-25"
+      "cost_price": 61.3593,
+      "buy_date": "2026-12-28"
     }
   ],
   "trade_log": [
@@ -42,9 +42,9 @@
       "reason": "AI决策：560390现价1.1214，虽已超触发价1.12，但为最强主线，追涨买入第一批"
     }
   ],
-  "total_assets": 96791.9,
+  "total_assets": 96899.01,
   "start_date": "2026-06-24",
-  "last_update": "2026-12-25 14:39:17",
+  "last_update": "2026-12-28 08:22:01",
   "_initial_positions": [
     {
       "code": "159558",
